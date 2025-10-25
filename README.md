@@ -1,2 +1,0 @@
-# PointOFDish
-POS system 
